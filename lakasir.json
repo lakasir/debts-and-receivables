@@ -1,0 +1,44 @@
+{
+  "api_version": 1,
+  "slug": "debts-and-receivables",
+  "title": "Debts and Receivables",
+  "version": "1.0.0-dev",
+  "min_app_version": null,
+  "publisher": {
+    "name": "lakasir",
+    "key_id": null
+  },
+  "requires": {
+    "modules": [],
+    "php": ">=8.3",
+    "ext": []
+  },
+  "capabilities": {
+    "reads": [
+      "members",
+      "sellings",
+      "products",
+      "payment_methods",
+      "receivables",
+      "receivable_items",
+      "receivable_payments"
+    ],
+    "owns_tables": [
+      "debts"
+    ],
+    "global_tables": [],
+    "hooks": [],
+    "routes": [
+      "panel"
+    ],
+    "assets": []
+  },
+  "permissions": [
+    "read receivable",
+    "read receivable payment",
+    "create receivable payment",
+    "update receivable payment",
+    "delete receivable payment"
+  ],
+  "features": []
+}

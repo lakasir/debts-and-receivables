@@ -5,14 +5,14 @@ namespace Modules\DebtsAndReceivables\Models;
 use App\Models\Tenants\Member;
 use App\Models\Tenants\Selling;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
-use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Lakasir\LakasirModule\Models\ModuleModel;
 
 /**
  * @mixin IdeHelperReceivable
  */
-class Receivable extends Model
+class Receivable extends ModuleModel
 {
     use HasFactory;
 

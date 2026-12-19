@@ -5,13 +5,13 @@ namespace Modules\DebtsAndReceivables\Models;
 use App\Models\Tenants\PaymentMethod;
 use App\Models\Tenants\User;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
-use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Lakasir\LakasirModule\Models\ModuleModel;
 
 /**
  * @mixin IdeHelperReceivablePayment
  */
-class ReceivablePayment extends Model
+class ReceivablePayment extends ModuleModel
 {
     use HasFactory;
 

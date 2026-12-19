@@ -3,9 +3,9 @@
 namespace Modules\DebtsAndReceivables\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
-use Illuminate\Database\Eloquent\Model;
+use Lakasir\LakasirModule\Models\ModuleModel;
 
-class Debt extends Model
+class Debt extends ModuleModel
 {
     use HasFactory;
 }
